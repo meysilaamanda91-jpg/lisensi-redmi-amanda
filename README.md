@@ -22,8 +22,8 @@ Konsep logo: Struk belanja dengan warna biru dan putih
 Filosofi: Menggambarkan transaksi penjualan yang praktis, modern, dan mudah 
 digunakan.
   <p align="center">
-<img src="./UMANARI_LOGO.jpg"
-alt="Logo Umanari"
+<img src="./Rumah Makan IndoKapau.png"
+alt="Logo Rumah Makan Indokapau"
 width="300">
 </p>
  5. Pemilihan Lisensi Distribusi:
